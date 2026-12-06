@@ -1,16 +1,16 @@
 # CPP-assignments-PL
   
-* **Name:** *Anjali Brijmohan Jha*
+* **Name:** *Rohanpreet Singh*
 
 * *MIT - ADT University, Loni, Pune*
 
 * **Class:** *SOC-8 (F.Y) (2026-27)*
 
-* **Roll No:** *43*
+* **Roll No:** *59*
 
 * **Department:** *CSE*
 
-* **Enrollment Number:** *ADT26SOCB0146*
+* **Enrollment Number:** *ADT26SOCB0818*
 
 * **Course:** *Programming Language (C++) : sem-I*
 
